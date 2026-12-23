@@ -1,0 +1,15 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import "@fontsource-variable/noto-sans-armenian";
+@import "@fontsource/mrs-saint-delafield/latin-400.css";
+
+/* Preserve cascade order across these sections. */
+@import "./styles/base.css";
+@import "./styles/story-and-hero.css";
+@import "./styles/sections.css";
+@import "./styles/services-and-team.css";
+@import "./styles/results-and-dialogs.css";
+@import "./styles/mobile.css";
+@import "./styles/service-pages-and-motion.css";
+@import "./styles/booking.css";
